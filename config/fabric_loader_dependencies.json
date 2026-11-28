@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "overrides": {
+    "yttr": {
+      "-conflicts": {
+        "roughlyenoughitems": "IGNORED"
+      },
+      "-recommends": {
+        "emi": "IGNORED"
+      }
+    },
+    "debugify": {
+      "-conflicts": {
+        "tooltipfix": "IGNORED"
+      }
+    },
+    "railways": {
+      "-recommends": {
+        "create": "IGNORED"
+      }
+    }
+  }
+}
