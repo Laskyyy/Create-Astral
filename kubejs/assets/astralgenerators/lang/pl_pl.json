@@ -1,0 +1,20 @@
+{
+  "custommachinery.astralgenerators.amalgamation_matrix":"Rdzeń Matrycy Amalgamacji",
+  "custommachinery.astralgenerators.amalgamation_matrix.text":"Matryca Amalgamacji",
+  "custommachinery.astralgenerators.assembler":"Asembler",
+  "custommachinery.astralgenerators.assembler.text":"Asembler",
+  "custommachinery.astralgenerators.fluid_boiler":"Sterownik Kotła Płynowego",
+  "custommachinery.astralgenerators.fluid_boiler.text":"Kocioł Płynowy",
+  "custommachinery.astralgenerators.fusion_reactor":"Sterownik Reaktora Fuzyjnego",
+  "custommachinery.astralgenerators.fusion_reactor.text":"Reaktor Fuzyjny",
+  "custommachinery.astralgenerators.particle_accelerator":"Sterownik Akceleratora Cząstek",
+  "custommachinery.astralgenerators.particle_accelerator.text":"Akcelerator Cząstek",
+  "custommachinery.astralgenerators.solid_boiler":"Sterownik Kotła Stałego",
+  "custommachinery.astralgenerators.solid_boiler.text":"Kocioł Stały",
+  "custommachinery.astralgenerators.steam_turbine":"Turbina Parowa",
+  "custommachinery.astralgenerators.steam_turbine.text":"Generator Parowy",
+  "fluid.astralgenerators.deuterium":"Deuter",
+  "fluid.astralgenerators.helium3":"Hel-3",
+  "fluid.astralgenerators.steam":"Para",
+  "fluid.astralgenerators.tritium":"Tryt"
+}

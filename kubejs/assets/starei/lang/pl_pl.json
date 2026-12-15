@@ -1,0 +1,17 @@
+{
+  "category.starei.channeling_transformer":"Kanalizowanie",
+  "category.starei.distillery":"Destylacja",
+  "category.starei.electrolyzer":"Elektroliza",
+  "category.starei.gas_mixer":"Miszanie Gazów",
+  "category.starei.shimmer_refinery":"Rafinacja Shimmeru",
+  "category.starei.slime_furnace":"Paliwo Szlamowe",
+  "category.starei.stone_growth":"Hodowla Kamienia",
+  "starei.planet.earth":"Ziemia",
+  "starei.planet.glacio":"Glacio",
+  "starei.planet.mars":"Mars",
+  "starei.planet.mercury":"Markury",
+  "starei.planet.moon":"Księżyc",
+  "starei.planet.venus":"Wenus",
+  "starei.slime_furnace.text1":"%d SU na %d RPM",
+  "starei.slime_furnace.text2":"%s sekundy"
+}
